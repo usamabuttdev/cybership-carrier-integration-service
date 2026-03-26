@@ -1,4 +1,3 @@
-import { CarrierServiceError } from '../src/common/errors/carrier-service.error';
 import type {
   HttpClient,
   HttpRequest,
